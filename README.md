@@ -1,18 +1,40 @@
-EAST Whitepaper
+East Whitepaper.1.1
+
 
 One Smartphone, One Node, One Future
 
----
-
 Introduction
 
-EAST is a next-generation digital ecosystem designed to create a secure, transparent, and accessible financial infrastructure for everyone.
+EAST is a next-generation decentralized infrastructure designed to make blockchain technology secure, transparent, and accessible to everyone.
 
-The EAST ecosystem began with a high-performance cloud ledger architecture that enables fast transactions, wallet management, mining statistics, staking systems, and transparent transaction records.
+Rather than focusing solely on building another Layer 1 blockchain, EAST is developing multiple foundational technologies simultaneously to redefine how decentralized networks operate.
 
-The long-term vision of EAST is to evolve into a mobile-first decentralized blockchain network where millions of smartphones can participate as validator nodes without requiring expensive mining hardware.
+The EAST ecosystem combines:
 
-EAST believes that the future of digital finance should be accessible to everyone, everywhere.
+- A high-performance EVM-compatible Layer 1 blockchain.
+- Browser-based Full Nodes.
+- Browser-based Light Nodes.
+- Mobile validator infrastructure.
+- Distributed data propagation.
+- Community-powered network security.
+
+Our vision is simple:
+
+Every smartphone can become part of the blockchain network.
+
+Not merely as a wallet, but as an active participant helping secure, validate, and distribute blockchain data across the world.
+
+---
+
+The EAST Vision
+
+Traditional blockchains rely heavily on validator servers and specialized infrastructure.
+
+EAST introduces a different approach.
+
+By leveraging modern browser technologies and peer-to-peer networking, millions of everyday devices can participate in maintaining blockchain data without requiring expensive hardware or complex setup.
+
+Our long-term mission is to build one of the world's largest decentralized mobile infrastructures.
 
 ---
 
@@ -20,13 +42,18 @@ EAST Ecosystem
 
 The EAST ecosystem consists of multiple integrated components:
 
-- EAST Wallet — A secure digital wallet for managing EAST assets.
-- EAST Ledger — A transparent transaction recording system.
-- EAST PASS — Premium ecosystem membership with additional benefits.
-- Mobile Mining System — A community-based reward distribution mechanism.
-- Staking & APY System — Sustainable rewards for long-term participants.
-- Mobile Validator Network — A future decentralized validation infrastructure.
-- EAST Treasury — A transparent reserve supporting ecosystem growth.
+- EAST Wallet
+- EAST Ledger
+- EAST PASS
+- Mobile Mining
+- Staking System
+- Mobile Validator Network
+- Browser Full Node Network
+- Browser Light Node Network
+- EAST Explorer
+- EAST Treasury
+
+Each component is designed to work together as part of a unified decentralized ecosystem.
 
 ---
 
@@ -34,219 +61,234 @@ Current Technology Foundation
 
 The first generation of EAST is built upon:
 
-- Serverless cloud infrastructure.
-- Secure database ledger architecture.
-- Encrypted transaction records.
-- RSA 4096 identity security system.
-- Scalable backend services.
-- Public transaction transparency through EAST Explorer.
+- Serverless cloud infrastructure
+- Secure ledger architecture
+- Encrypted transaction records
+- RSA 4096 identity security
+- Scalable backend services
+- Public transaction explorer
+- Mobile-first ecosystem architecture
 
-This foundation represents the first stage of EAST's journey toward decentralization.
-
----
-
-EAST Development Roadmap
-
-Genesis Foundation
-
-The initial EAST infrastructure has established:
-
-- EAST Wallet infrastructure.
-- Transaction ledger implementation.
-- User wallet management.
-- Mining statistics engine.
-- EAST PASS ecosystem.
-- Staking mechanism.
-- Secure API architecture.
-- Database integration.
+This infrastructure serves as the foundation for the next stage of EAST's decentralization roadmap.
 
 ---
 
-Transparency & Public Economy
+Beyond Layer 1
 
-Future developments include:
+EAST is not only building an EVM-compatible Layer 1 blockchain.
 
-- EAST Explorer.
-- Public transaction hash verification.
-- Wallet transaction history.
-- Supply transparency dashboard.
-- Mining reward tracking.
-- EAST PASS APY transparency.
-- Treasury monitoring and auditing.
+One of the project's primary objectives is solving a much more ambitious challenge:
+
+Running blockchain infrastructure directly inside web browsers.
+
+The EAST team is actively researching and developing technologies that allow browsers to become decentralized network participants capable of storing, validating, and distributing blockchain data.
+
+This significantly lowers the barrier to participating in blockchain infrastructure while improving decentralization across the network.
 
 ---
 
-EAST Hybrid Chain Architecture
+Browser Full Node Network
 
-EAST will evolve from a cloud ledger into a hybrid blockchain architecture.
+One of EAST's most ambitious innovations is the Browser Full Node.
 
-The hybrid model introduces:
+Unlike traditional blockchain full nodes that require dedicated servers, EAST Browser Full Nodes are designed to operate directly inside modern web browsers.
 
-- EAST Blocks.
-- Sequential block numbers.
-- Previous block hash references.
-- Transaction integrity verification.
-- Validator signatures.
-- Immutable historical records.
-- Advanced blockchain explorer.
+Their responsibilities include:
 
-This combines the performance of cloud infrastructure with the security principles of blockchain technology.
+- Maintaining blockchain history.
+- Verifying every received block independently.
+- Verifying transaction integrity.
+- Storing blockchain data locally.
+- Redistributing validated blocks to other peers through peer-to-peer networking.
+- Increasing network redundancy.
+- Helping preserve blockchain history across geographically distributed devices.
+
+By distributing blockchain data among thousands or millions of browsers, EAST aims to reduce dependence on centralized infrastructure while strengthening long-term network resilience.
+
+---
+
+Browser Light Node Network
+
+Alongside Full Nodes, EAST is developing Browser Light Nodes.
+
+Light Nodes are optimized for lightweight devices while still participating in blockchain verification.
+
+Responsibilities include:
+
+- Independently verifying block headers.
+- Validating cryptographic proofs.
+- Confirming received blockchain data.
+- Broadcasting validated data to neighboring peers.
+- Participating in peer discovery.
+- Strengthening network availability.
+
+Rather than acting as passive clients, Browser Light Nodes actively contribute to network security and data propagation.
+
+---
+
+Global Peer-to-Peer Data Network
+
+The Browser Full Node and Browser Light Node networks communicate using peer-to-peer technology.
+
+Instead of relying solely on validator servers, blockchain data can be propagated directly between participating devices around the world.
+
+Every verified block can be independently checked before being forwarded to additional peers.
+
+This architecture provides:
+
+- Geographic data distribution.
+- Reduced reliance on centralized infrastructure.
+- Faster decentralized propagation.
+- Increased censorship resistance.
+- Greater network redundancy.
+- Independent verification by participating devices.
+
+Every participating browser becomes another point of resilience for the blockchain network.
 
 ---
 
 Mobile Validator Network
 
-Every Smartphone Can Become a Node
+Every Smartphone Can Become a Node.
 
-EAST aims to transform smartphones into lightweight validator nodes.
+EAST continues developing its mobile validator infrastructure where smartphones may participate in securing the blockchain.
 
 Validator responsibilities include:
 
 - Transaction verification.
 - Block validation.
-- Network availability.
-- Network security.
 - Consensus participation.
+- Network availability.
+- Security contribution.
+
+Validators remain an essential component of the blockchain while Browser Full Nodes and Browser Light Nodes provide additional decentralized verification and data distribution.
 
 ---
 
 EAST Consensus Model
 
-EAST plans to implement a hybrid consensus mechanism:
+EAST plans to implement a hybrid consensus architecture combining multiple mechanisms to improve decentralization, efficiency, and reliability.
+
+These include:
 
 Proof of Stake (PoS)
 
-Participants stake EAST assets to participate in securing the network.
+Participants secure the network through staking.
 
 Proof of Reputation (PoR)
 
-Validator trust is calculated based on reliability, historical performance, and contribution to the ecosystem.
+Validator trust is evaluated through long-term reliability, historical performance, and contribution.
 
 Proof of Availability (PoA)
 
-Consistently active devices receive higher validator reputation.
+Nodes that consistently remain online and responsive receive greater reputation within the network.
 
-Validator factors include:
+Evaluation factors include:
 
-- EAST staking amount.
-- Device uptime.
-- Connection stability.
-- Network latency.
-- Historical reliability.
-- Community reputation.
+- Stake amount
+- Device uptime
+- Connection stability
+- Network latency
+- Historical reliability
+- Community contribution
+
+---
+
+Incentivized Network Participation
+
+EAST believes decentralization should reward meaningful participation.
+
+Future ecosystem incentives are planned for participants who help strengthen the network by operating:
+
+- Browser Full Nodes
+- Browser Light Nodes
+- Mobile Validators
+
+These participants contribute computing resources, bandwidth, storage, and independent verification that improve blockchain security and resilience.
+
+Specific incentive mechanisms will evolve alongside the network as the protocol matures.
 
 ---
 
 EAST PASS Ecosystem
 
-EAST PASS is a premium gateway into the EAST network.
+EAST PASS serves as a premium gateway into the EAST ecosystem.
 
-Benefits include:
+Benefits may include:
 
-- Enhanced mobile mining acceleration.
-- EAST staking APY rewards.
-- Validator ecosystem benefits.
-- Access to exclusive ecosystem features.
-- Priority access to future EAST innovations.
+- Enhanced mining acceleration
+- Staking benefits
+- Validator ecosystem participation
+- Early access to ecosystem features
+- Priority access to future innovations
 
-Founder EAST PASS holders are recognized as early supporters of the network while maintaining a fair decentralized ecosystem.
-
----
-
-EAST Tokenomics
-
-Fixed Maximum Supply
-
-Total Supply: 1,000,000,000 EAST
-
-The EAST token distribution prioritizes community ownership, sustainability, ecosystem growth, and decentralization.
-
-Allocation| Percentage| Amount
-Mining & Community Rewards| 65%| 650,000,000 EAST
-Liquidity Pool| 10%| 100,000,000 EAST
-Treasury & Ecosystem Reserve| 10%| 100,000,000 EAST
-Founder Allocation| 5%| 50,000,000 EAST
-Marketing & Growth| 5%| 50,000,000 EAST
-Team & Development| 5%| 50,000,000 EAST
-Total| 100%| 1,000,000,000 EAST
+Founder EAST PASS holders represent the earliest supporters while maintaining the long-term vision of a decentralized ecosystem.
 
 ---
 
-Mining & Community Reward Distribution
+Development Roadmap
 
-The community allocation of 650,000,000 EAST is divided into:
+Phase 1 — Foundation
 
-- Mobile Mining Rewards — 400,000,000 EAST
-- EAST PASS APY & Staking Rewards — 100,000,000 EAST
-- Mobile Validator Rewards — 100,000,000 EAST
-- Community Campaigns & Incentives — 50,000,000 EAST
+- EAST Wallet
+- Secure Ledger
+- Mining System
+- Staking
+- EAST PASS
+- Explorer
+- Backend Infrastructure
 
----
+Phase 2 — Hybrid Blockchain
 
-Liquidity Pool
+- EVM-Compatible Layer 1
+- Blockchain Explorer
+- Block Validation
+- Validator Network
+- Hybrid Consensus
 
-The liquidity reserve supports future market operations, including:
+Phase 3 — Browser Network
 
-- Initial liquidity.
-- Trading pair support.
-- Market stability.
-- Reduced transaction slippage.
-- Future exchange integrations.
+- Browser Light Node Prototype
+- Browser Full Node Prototype
+- Global P2P Networking
+- Distributed Blockchain Storage
+- Independent Browser Validation
 
-Liquidity management will follow transparent ecosystem policies.
+Phase 4 — Decentralized Infrastructure
 
----
-
-Treasury & Sustainability
-
-The EAST Treasury supports long-term ecosystem development through:
-
-- Infrastructure expansion.
-- Security improvements.
-- Research and innovation.
-- Strategic partnerships.
-- Ecosystem growth.
-- Emergency reserves.
-
-Treasury activities are intended to be transparently recorded within the EAST ecosystem.
+- Worldwide Browser Nodes
+- Community Governance
+- EAST DAO
+- Fully Distributed Network
+- Large-Scale Mobile Infrastructure
 
 ---
 
-Founder, Team & Marketing Allocation
+Prototype Community
 
-Founder — 5%
+The first prototype of the EAST Browser Node technology is being introduced through Telegram Mini Apps.
 
-Founder allocation recognizes the original vision and long-term commitment to building EAST.
+This allows the global community to participate from the earliest stages by running experimental browser nodes directly from their smartphones.
 
-Long-term vesting mechanisms are recommended to maintain ecosystem stability and community trust.
+Community members are encouraged to:
 
-Team & Development — 5%
+- Test new technologies.
+- Operate Browser Nodes.
+- Evaluate network performance.
+- Share feedback and real-world experiences.
+- Help improve protocol design.
+- Contribute to the evolution of the ecosystem.
 
-Allocated to developers, engineers, designers, and contributors maintaining the EAST ecosystem.
-
-Marketing & Growth — 5%
-
-Dedicated to global adoption, partnerships, ambassadors, educational campaigns, and community expansion.
+The EAST community is more than a group of users—it is an active partner in shaping the future of decentralized infrastructure.
 
 ---
 
 Decentralized Future
 
-The ultimate vision of EAST is a community-powered digital financial network where users become participants in security, validation, and governance.
+EAST envisions a future where blockchain infrastructure is no longer limited to specialized servers.
 
-Future expansion includes:
+Instead, millions of everyday devices will collectively maintain, verify, and distribute blockchain data through decentralized peer-to-peer networking.
 
-- Global mobile validator network.
-- Decentralized validator selection.
-- Community governance.
-- EAST DAO ecosystem.
-- Advanced blockchain infrastructure.
-- A fully transparent and publicly auditable network.
+Our long-term objective is to create a global ecosystem where smartphones, browsers, validators, Full Nodes, and Light Nodes work together to build a blockchain that is more decentralized, more resilient, and more accessible than ever before.
 
----
-
-EAST Vision
-
-«One Smartphone, One Node, One Future.»
-
-EAST is building a future where anyone can participate in a secure, energy-efficient, and accessible digital economy directly from their smartphone.
+One Smartphone. One Node. One
